@@ -1,0 +1,12 @@
+name = "DunceHatCollapse"
+defaultTargets = ["DunceHatCollapse"]
+moreLeanArgs = ["-j1", "-M", "1536"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "DunceHatCollapse"
+roots = ["DunceHatCollapse", "DunceProductContraction", "DuncePL", "TrianglePrismReuse", "DunceTopology", "DunceFullCollapse", "DunceGlobalLift", "CollapseSequence", "RealPrism", "DunceOverlap", "StaircaseBridge", "PrismGluing", "SimplexCollapse", "DunceProductChunk"]
