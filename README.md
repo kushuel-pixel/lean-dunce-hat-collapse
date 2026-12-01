@@ -33,3 +33,11 @@ To generate a candidate trace for the small example, run `node examples/search_c
 - R. Grunert, W. Kühnel, and G. Rote, [*PL Morse theory in low dimensions*](https://arxiv.org/html/1912.05054v1#S10), §10, for the eight-vertex input triangulation.
 
 Prepared by Hiromu Yasuno with AI assistance in developing the formalization, implementing the checks, and preparing the documentation.
+
+## Related Lean work
+
+[Tau Ceti's dunce-hat formalization](https://github.com/TauCetiProject/TauCeti/blob/f6a70c1b68fb4b512b07b51ae3725c4785d8a768/TauCeti/AlgebraicTopology/SimplicialComplex/DunceHat.lean) also checks a 131-step collapse of a staircase cylinder. It uses a bit-mask certificate and a general cylinder realization theorem. This repository is a standalone worked example using explicit vertex lists, a trace-to-homotopy proof, and a small triangle-prism reuse example.
+
+## License
+
+Copyright © 2026 Hiromu Yasuno. The original material in this repository is licensed under the [Apache License 2.0](LICENSE). Dependencies retain their own licenses.
